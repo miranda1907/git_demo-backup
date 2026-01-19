@@ -13,3 +13,5 @@ moree
 hello
 
 more
+
+content to be stashed
